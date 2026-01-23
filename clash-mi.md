@@ -52,7 +52,10 @@ Clash Mi是基于Clash Meta(mihomo)内核Android安卓手机、iOS苹果手机�
 
 免费节点资源少或者觉得免费节点不稳定的话可以考虑购买收费节点。
 
-技术小白建议购买机场，无需编写配置文件，直接导入节点订阅地址链接即可使用，机场推荐购买：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  九折优惠码：LxwSsaay
+技术小白建议购买机场，无需编写配置文件，直接导入节点订阅地址链接即可使用，机场推荐购买：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  免费观看netflix、disney+、primevideo、hbomax   九折优惠码：LxwSsaay
+
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用代理打开
+
 
 ### 自己搭建节点
 

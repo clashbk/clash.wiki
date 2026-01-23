@@ -112,9 +112,9 @@
 
 免费观看netflix、disney+、primevideo、hbomax （付费套餐）
 
-网站注册地址：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】 九折优惠码：LxwSsaay
+网站注册地址：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  九折优惠码：LxwSsaay
 
-注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用代理打开
 
 ## 高速机场推荐2：【星链加速】
 
@@ -129,4 +129,4 @@
 
 网站地址：【[星辰加速（点击注册）](https://starlinkboost.com/#/register?code=9kfk8enH)】 九折优惠码：3UJuVnqS
 
-注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用代理打开

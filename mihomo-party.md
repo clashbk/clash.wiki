@@ -64,7 +64,10 @@ Mihomo Party是基于Clash Meta(mihomo)内核Windows系统、macOS系统苹果�
 
 技术小白建议购买机场，无需编写配置文件，直接导入节点订阅地址链接即可使用。
 
-机场推荐：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  九折优惠码：LxwSsaay
+机场推荐：【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  免费观看netflix、disney+、primevideo、hbomax   九折优惠码：LxwSsaay
+
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用代理打开
+
 
 ### 自己搭建节点
 
